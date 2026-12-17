@@ -1,0 +1,170 @@
+THE GIRL IN THE OLD VIDEO — KDP UPLOAD PACKAGE
+Jeff D. Bridges
+
+Files in this package
+  1. THE_GIRL_IN_THE_OLD_VIDEO_Paperback_6x9_bleed.pdf  -> Paperback manuscript
+  2. THE_GIRL_IN_THE_OLD_VIDEO_Kindle.epub               -> Kindle eBook manuscript
+  3. This sheet                                          -> Everything you type into KDP
+
+=====================================================================
+STEP 1 — BOOK DETAILS (same for Kindle eBook and Paperback)
+=====================================================================
+
+Language:          English
+
+Book Title:        The Girl in the Old Video
+
+Subtitle:          A Psychological Mystery Thriller About an Old Home Movie, a Missing Girl, and a Crime Hidden in the Background
+
+Series:            leave blank
+Edition Number:    leave blank
+
+Author:            Jeff D. Bridges
+                   (First name: Jeff D.   Last name: Bridges)
+
+Contributors:      leave blank
+
+---------------------------------------------------------------------
+DESCRIPTION (paste into the KDP description box)
+---------------------------------------------------------------------
+After pasting, use the editor's B button to make these two parts bold:
+  - the first two lines (the opening hook)
+  - the book title in the last paragraph
+
+--- copy from the next line ---
+Someone cut seventeen feet of tape out of a family's 1998 summer home movie. They missed two frames.
+
+In those two frames, a sixteen-year-old girl stands on a boathouse balcony, staring into the camera, terrified. She has been missing for five days.
+
+Emma Linwood brings dead videotapes back to life for a living. Six months ago she was a celebrated documentary filmmaker, until a faked interview she failed to catch destroyed her name. Now she works alone in a cold carriage house in New York's Hudson Valley, restoring other people's memories one frame at a time.
+
+Then a box of home movies from an estate on Blackwood Lake lands on her workbench.
+
+The girl in the hidden frames is Chloe Vance. Everyone in town knows how her story ended. She walked out of her house on the night of July 2, 1998. Police found her blood in her stepfather's workshop. He was convicted of her murder and has spent twenty-four years in prison.
+
+But the tape is dated July 7. Chloe was alive, hiding at the lake house of one of the richest families in the county, five days after the court said she died.
+
+Emma made one public mistake. She cannot afford another. Yet every answer she uncovers leads closer to the people who closed this case, and they still run the town.
+
+Someone is following her car. Someone is willing to burn everything she owns to stop her. And the only witness left is a frightened girl trapped in two frames of fading magnetic tape.
+
+The Girl in the Old Video is a tense psychological mystery about a wrongful conviction, a small town's buried secret, and the woman who refuses to look away. For readers who love cold cases, real forensic detail, and twists that change everything.
+--- copy to the line above ---
+(about 1,600 characters; KDP's limit is 4,000)
+
+Amazon rules check for this description:
+  - No reviews, quotes or endorsements
+  - No price, discount, "free" or time-limited offers
+  - No links, email addresses or contact details
+  - No other authors' names or book titles
+  - No "bestseller" or ranking claims
+  - No spoilers: the killer, the ending and the final twists are not revealed
+    (everything above happens in Chapters 1 and 2)
+  - No sexual content
+
+---------------------------------------------------------------------
+Publishing rights:   I own the copyright and I hold the necessary publishing rights
+Primary audience:    Sexually explicit images or title: NO
+Reading age:         leave blank (the book contains violence; do not mark it as a children's title)
+
+---------------------------------------------------------------------
+CATEGORIES (choose 3 for the eBook and 3 for the paperback)
+---------------------------------------------------------------------
+KDP's category names change from time to time. Search for these words and
+pick the closest match:
+
+  1. Mystery, Thriller & Suspense > Thrillers & Suspense > Psychological
+  2. Mystery, Thriller & Suspense > Mystery > Women Sleuths
+  3. Mystery, Thriller & Suspense > Thrillers & Suspense > Crime > Murder
+     (alternative if not available: Mystery > Police Procedurals)
+
+---------------------------------------------------------------------
+KEYWORDS (one line per box; each is under 50 characters)
+---------------------------------------------------------------------
+  1. wrongful conviction cold case small town secrets
+  2. vhs tape forensic analysis found footage evidence
+  3. corrupt police cover up conspiracy suspense
+  4. female amateur sleuth investigation noir
+  5. hudson valley new york catskills lakeside
+  6. teenage disappearance unsolved murder 1990s
+  7. twist ending revenge justice redemption
+
+  - No word repeats across the seven boxes
+  - No words that are already in your title or subtitle
+  - No other authors, book titles, "bestseller", "free" or "Kindle Unlimited"
+
+---------------------------------------------------------------------
+AI-GENERATED CONTENT QUESTION
+---------------------------------------------------------------------
+KDP asks whether the text, images or translation were AI-generated.
+Answer it truthfully for your book. Amazon's own definitions:
+  - AI-generated: text or images created by an AI tool, even if you
+    edited them afterwards. This must be disclosed.
+  - AI-assisted: you created the content yourself and used a tool only to
+    edit, check, format or improve it. This does not need to be disclosed.
+Your answer is not shown to customers.
+
+=====================================================================
+STEP 2 — KINDLE EBOOK CONTENT
+=====================================================================
+Digital Rights Management:   Yes (your choice)
+Manuscript:                  Upload THE_GIRL_IN_THE_OLD_VIDEO_Kindle.epub
+Kindle cover:                Upload your front cover as JPG
+                             Recommended size: 1600 x 2560 pixels
+After uploading, open the Kindle Previewer and check a few chapters.
+
+=====================================================================
+STEP 3 — PAPERBACK CONTENT
+=====================================================================
+ISBN:                Get a free KDP ISBN
+Publication date:    leave blank (it fills in when you publish)
+Ink and paper:       Black & white interior with WHITE paper
+Trim size:           6 x 9 in
+Bleed settings:      BLEED (PDF only)
+Cover finish:        Matte (recommended for thrillers) or Glossy
+Manuscript:          Upload THE_GIRL_IN_THE_OLD_VIDEO_Paperback_6x9_bleed.pdf
+Book cover:          "Upload a cover you already have (print-ready PDF only)"
+
+Cover size for this book (218 pages, bleed included):
+  White paper:  spine 0.491 in   full cover 12.741 x 9.25 in
+  Cream paper:  spine 0.545 in   full cover 12.795 x 9.25 in
+  Confirm with KDP's Cover Calculator: 6 x 9, 218 pages, your paper type.
+  Leave a 2 x 1.2 in empty area at the bottom right of the back cover
+  for the barcode.
+
+Click "Launch Previewer" and check:
+  - no red warnings
+  - the chapter art reaches the page edges
+  - chapters start on right-hand pages
+Then click Approve.
+
+=====================================================================
+STEP 4 — PRICING (suggested)
+=====================================================================
+KDP Select (Kindle Unlimited):   Recommended for a new author. Readers in
+                                 Kindle Unlimited read for free and you are
+                                 paid per page read. Requires the eBook to be
+                                 sold only on Amazon for 90 days.
+Territories:                     All territories
+
+Kindle eBook:     $4.99   (70% royalty, about $3.40 per sale)
+Paperback:        $14.99  (60% royalty minus printing; printing costs
+                           about $3.62, so you earn about $5.37 per sale)
+
+=====================================================================
+EXTRA — BACK COVER TEXT (shorter, fits a 6 x 9 back cover)
+=====================================================================
+Someone cut seventeen feet of tape out of a family's 1998 summer home movie. They missed two frames.
+
+In them, sixteen-year-old Chloe Vance stands on a boathouse balcony, terrified, five days after she went missing. The court says she was already dead. Her stepfather has spent twenty-four years in prison for her murder.
+
+Disgraced documentary filmmaker Emma Linwood restores old videotapes for a living. She knows what she saw. But the people who closed Chloe's case still run the town, and someone is willing to burn everything Emma owns to keep that tape in the dark.
+
+A tense psychological mystery about a wrongful conviction, a small town's buried secret, and the woman who refuses to look away.
+
+=====================================================================
+EXTRA — SHORT LINES FOR ADS AND SOCIAL POSTS
+=====================================================================
+  - Two frames of an old home movie prove a convicted man is innocent.
+  - She was supposed to be dead. The tape shows her alive five days later.
+  - Someone cut seventeen feet from the family video. They missed two frames.
