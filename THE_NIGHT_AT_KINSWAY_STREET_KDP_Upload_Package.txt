@@ -1,0 +1,133 @@
+THE NIGHT AT KINSWAY STREET — KDP UPLOAD PACKAGE
+Jeff D. Bridges
+
+Files
+  THE_NIGHT_AT_KINSWAY_STREET_Paperback_6x9_bleed.pdf  -> Paperback manuscript
+  THE_NIGHT_AT_KINSWAY_STREET_Kindle.epub               -> Kindle eBook manuscript
+
+=====================================================================
+BOOK DETAILS
+=====================================================================
+Language:   English
+Title:      The Night at Kinsway Street
+Subtitle:   A Domestic Psychological Thriller About an Unlocked Door, a Photograph No One Took, and a Family Being Watched
+Author:     Jeff D. Bridges
+Series, Edition, Contributors: leave blank
+Publishing rights: I own the copyright and I hold the necessary publishing rights
+Sexually explicit images or title: No
+Reading age: leave blank
+
+=====================================================================
+DESCRIPTION (bold the first two lines and the book title in KDP)
+=====================================================================
+At dawn, Claire Harrison finds her front door standing open.
+
+On the kitchen island, someone has left a black-and-white photograph of her, taken from inside her own house.
+
+Nothing is missing. Nothing is broken. On the back of the print, in careful handwriting, is a single line: Your table is set on rotten ground.
+
+Claire spent sixteen months restoring 44 Kinsway Street, a 1934 brick house on a quiet cul-de-sac in Connecticut. She knows how old buildings fail: slowly, out of sight, long before anyone notices the cracks. Her husband, Paul, a respected structural engineer, says it was kids. The police call it a prank.
+
+The locksmith says otherwise. The lock was not picked. Someone has a key, copied two years ago while the house was stripped to its studs.
+
+Then Claire opens Paul's locked credenza and finds the envelopes. Surveillance photos of their life: his car, their back patio, their kitchen window at night. And receipts for cashier's checks, five thousand dollars at a time, paid to a company she has never heard of.
+
+Paul has known all along. And he has been paying to keep it quiet.
+
+The trail leads back to a building collapse the city would rather forget, a young engineer found drowned in a reservoir, and a file that was sealed for good reason. With a storm bearing down on Kinsway Street and only days before everything breaks, Claire has to decide who the real danger is: the stranger with the key, or the man sleeping beside her.
+
+The Night at Kinsway Street is a tense domestic thriller about an unlocked door, a marriage built on a hidden fault line, and a wife who refuses to look away. For readers who love slow-burning suspense, secrets inside a marriage, and twists that change everything.
+
+=====================================================================
+CATEGORIES (choose 3 for eBook and 3 for paperback)
+=====================================================================
+Mystery, Thriller & Suspense > Thrillers & Suspense > Domestic Thrillers
+Mystery, Thriller & Suspense > Thrillers & Suspense > Psychological
+Mystery, Thriller & Suspense > Mystery > Women Sleuths
+
+=====================================================================
+KEYWORDS (one per box, each under 50 characters)
+=====================================================================
+husband secrets marriage lies betrayal suspense
+blackmail stalker surveillance home intruder
+building collapse cover up corruption cold case
+wife amateur sleuth investigation crime fiction
+connecticut small town new england mystery
+old house restoration architect creepy neighbors
+shocking twist ending page turner whistleblower
+
+=====================================================================
+AI-GENERATED CONTENT QUESTION
+=====================================================================
+Answer truthfully for your book, using Amazon's definitions:
+  AI-generated: text or images created by an AI tool, even if edited afterwards (must be disclosed)
+  AI-assisted: you created it and used a tool only to edit, check or format it (no disclosure needed)
+
+=====================================================================
+KINDLE EBOOK
+=====================================================================
+Manuscript:  THE_NIGHT_AT_KINSWAY_STREET_Kindle.epub
+Cover:       JPG, 1600 x 2560 pixels
+Price:       $4.99 (70% royalty, about $3.40 per sale)
+KDP Select:  recommended (Kindle Unlimited readers)
+
+=====================================================================
+PAPERBACK
+=====================================================================
+ISBN:          free KDP ISBN
+Ink and paper: Black & white, white paper
+Trim size:     6 x 9 in
+Bleed:         Bleed (PDF only)
+Cover finish:  Matte
+Manuscript:    THE_NIGHT_AT_KINSWAY_STREET_Paperback_6x9_bleed.pdf
+Cover size (189 pages, bleed):
+  White paper: spine 0.426 in, full cover 12.676 x 9.25 in
+  Cream paper: spine 0.473 in, full cover 12.723 x 9.25 in
+  Leave 2 x 1.2 in empty at the bottom right of the back cover for the barcode.
+Price:         $13.99 (printing about $3.27; you earn about $5.12 per sale)
+
+=====================================================================
+BACK COVER TEXT
+=====================================================================
+At dawn, Claire Harrison finds her front door standing open. On the kitchen island lies a black-and-white photograph of her, taken from inside her own house. On the back: Your table is set on rotten ground.
+
+The locksmith says the lock was not picked. Someone has a key.
+
+Then Claire finds the envelopes hidden in her husband's office: surveillance photos of their family, and receipts for thousands of dollars he has been paying in secret.
+
+Paul has known all along. And the reason is buried in a building collapse the city sealed away years ago.
+
+A tense domestic thriller about an unlocked door, a marriage built on a hidden fault line, and a wife who refuses to look away.
+
+=====================================================================
+AD AND SOCIAL LINES
+=====================================================================
+She found her front door open at dawn. Nothing was taken. Something was left.
+Someone photographed her from inside her own house.
+Her husband knew all along. He's been paying to keep it quiet.
+
+=====================================================================
+COVER PROMPT (front cover, with text)
+=====================================================================
+A professional bestselling domestic thriller book cover, 6x9 inch vertical format, 300 dpi.
+
+IMAGE: A real 35mm film photograph, not digital art. A handsome 1934 dark clinker-brick two-story house with black louvered shutters on a quiet suburban cul-de-sac in Connecticut, at blue hour before dawn in October. The heavy front door stands slightly open, a thin line of warm yellow light spilling from the dark hallway onto the brick steps. Fallen maple leaves and light frost on the front walk. Thick river mist drifting across the lawn and hemlock trees. One upstairs window faintly lit. Muted palette of cold blue-gray, deep charcoal and a single warm amber glow. Calm, ordinary, quietly wrong. Realistic, natural textures, documentary photography style, slight film grain.
+
+TEXT, spelled exactly as written, clean and sharp:
+Top third, large bold condensed sans-serif, white, on two or three lines:
+"THE NIGHT AT KINSWAY STREET"
+Directly below the title, small clean sans-serif, white, centered:
+"A Domestic Psychological Thriller About an Unlocked Door, a Photograph No One Took, and a Family Being Watched"
+Bottom of the cover, bold condensed sans-serif, white, wide letter spacing:
+"JEFF D. BRIDGES"
+
+STYLE: Clean modern thriller typography, strong contrast, title readable at thumbnail size, no other text, no logos, no watermark, no borders.
+
+NEGATIVE PROMPT:
+misspelled text, extra text, random letters, watermark, logo, illustration, painting, cartoon, 3d render, digital art, fantasy, ghost, monster, blood, gore, neon colors, oversaturated, HDR, lens flare, plastic look, distorted house, warped windows, crooked door, floating objects, people, faces, blurry title
+
+Shorter subtitle if the tool misspells the long one:
+"A Domestic Psychological Thriller"
+
+BACK COVER AND SPINE BACKGROUND PROMPT:
+A real 35mm film photograph continuing the same scene: dark brick wall and black shutters in pre-dawn mist, frost on fallen maple leaves, dark hemlocks behind, one faint warm window glow far to one side. No people, no text. Large dark even areas for reading text. Muted cold blue-gray and charcoal with a little amber, natural film grain, realistic documentary style. Wide horizontal composition, 300 dpi.
