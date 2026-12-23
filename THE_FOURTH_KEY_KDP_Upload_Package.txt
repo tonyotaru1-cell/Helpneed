@@ -1,0 +1,129 @@
+THE FOURTH KEY — KDP UPLOAD PACKAGE
+Jeff D. Bridges
+
+Files
+  THE_FOURTH_KEY_Paperback_6x9_bleed.pdf  -> Paperback manuscript
+  THE_FOURTH_KEY_Kindle.epub               -> Kindle eBook manuscript
+
+=====================================================================
+BOOK DETAILS
+=====================================================================
+Language:   English
+Title:      The Fourth Key
+Subtitle:   A Psychological Mystery Thriller About Three Keys, a Missing Address, and a Secret That Someone Killed to Protect
+Author:     Jeff D. Bridges
+Series, Edition, Contributors: leave blank
+Publishing rights: I own the copyright and I hold the necessary publishing rights
+Sexually explicit images or title: No
+Reading age: leave blank
+
+=====================================================================
+DESCRIPTION (bold the first two lines and the book title in KDP)
+=====================================================================
+A retired police commander is found dead in an abandoned canal tower, three keys glued into his hands.
+
+Beside him, a typed card: The fourth key is not metal. It is the spoken cipher that unlocks the ground.
+
+Detective Noah Carter has not been trusted in his own precinct for a year. Arthur Vance ran Internal Affairs before Noah ever made sergeant, and has not set foot in a police station in twenty years. Now he is dead in a freezing switching tower on the Port Sterling waterfront, with bruises on his face, chemical burns in his mouth, and a scene arranged like a message.
+
+The captain who saved Noah's career wants it logged as a natural death before the press hears a word. The medical examiner refuses to sign. And the keys will not stay quiet.
+
+One opens a locker in a condemned telegraph depot. One opens a safe-deposit box downtown. One leads to an address that is being erased from every county record, page by page, while Noah and his partner, Detective Priya Shaw, try to find it.
+
+Then they find the tracker hidden in the wheel well of their unmarked car.
+
+Someone inside the department is watching every move they make. Someone killed to protect what is buried at that address. And the only man who knew the whole truth left it locked in a cipher that only the living can speak.
+
+The Fourth Key is a tense psychological mystery about a dead man's puzzle, a city built on a buried crime, and a detective who has nothing left to lose. For readers who love police procedurals, clever clues, gritty winter noir, and twists that change everything.
+
+=====================================================================
+CATEGORIES (choose 3 for eBook and 3 for paperback)
+=====================================================================
+Mystery, Thriller & Suspense > Mystery > Police Procedurals
+Mystery, Thriller & Suspense > Thrillers & Suspense > Psychological
+Mystery, Thriller & Suspense > Thrillers & Suspense > Crime > Murder
+
+=====================================================================
+KEYWORDS (one per box, each under 50 characters)
+=====================================================================
+police procedural detective murder investigation
+corrupt cops cover up conspiracy cold case
+locked room puzzle cipher code clues riddle
+internal affairs mentor betrayal suspense
+gritty crime fiction winter port city noir
+buried body hidden grave forensic autopsy
+shocking twist ending page turner whodunit
+
+=====================================================================
+AI-GENERATED CONTENT QUESTION
+=====================================================================
+Answer truthfully for your book, using Amazon's definitions:
+  AI-generated: text or images created by an AI tool, even if edited afterwards (must be disclosed)
+  AI-assisted: you created it and used a tool only to edit, check or format it (no disclosure needed)
+
+=====================================================================
+KINDLE EBOOK
+=====================================================================
+Manuscript:  THE_FOURTH_KEY_Kindle.epub
+Cover:       JPG, 1600 x 2560 pixels
+Price:       $4.99 (70% royalty, about $3.40 per sale)
+KDP Select:  recommended (Kindle Unlimited readers)
+
+=====================================================================
+PAPERBACK
+=====================================================================
+ISBN:          free KDP ISBN
+Ink and paper: Black & white, white paper
+Trim size:     6 x 9 in
+Bleed:         Bleed (PDF only)
+Cover finish:  Matte
+Manuscript:    THE_FOURTH_KEY_Paperback_6x9_bleed.pdf
+Cover size (203 pages, bleed):
+  White paper: spine 0.457 in, full cover 12.707 x 9.25 in
+  Cream paper: spine 0.508 in, full cover 12.758 x 9.25 in
+  Leave 2 x 1.2 in empty at the bottom right of the back cover for the barcode.
+Price:         $14.99 (printing about $3.44; you earn about $5.55 per sale)
+
+=====================================================================
+BACK COVER TEXT
+=====================================================================
+A retired police commander is found dead in an abandoned canal tower, three keys glued into his hands. Beside him, a typed card: The fourth key is not metal. It is the spoken cipher that unlocks the ground.
+
+Detective Noah Carter's captain wants it logged as a natural death. The medical examiner refuses. And the keys lead to an address that is vanishing from every county record while Noah tries to find it.
+
+Someone inside the department is watching. Someone killed to protect what is buried there.
+
+A tense psychological mystery about a dead man's puzzle, a city built on a buried crime, and a detective with nothing left to lose.
+
+=====================================================================
+AD AND SOCIAL LINES
+=====================================================================
+Three keys glued into a dead man's hands. The fourth one was never made of metal.
+The address he died to protect is disappearing from every record.
+His captain wants it called natural causes. The keys say murder.
+
+=====================================================================
+COVER PROMPT (front cover, with text)
+=====================================================================
+A professional bestselling crime thriller book cover, 6x9 inch vertical format, 300 dpi.
+
+IMAGE: A real 35mm film photograph, not digital art. A narrow three-story brick railway switching tower standing alone beside a black industrial canal at night in November, freezing sleet falling. Rusted rail spurs converge toward the tower across frosted gravel. One upper window glows a weak yellow. A strip of yellow police tape flutters in the wind at the foot of an iron spiral staircase. In the lower foreground, three old brass keys of different shapes lie on a frost-covered steel rail, sharp and in focus. Muted palette of cold steel blue, charcoal black and tarnished brass, with one warm window glow. Gritty, realistic, documentary photography style, natural film grain.
+
+TEXT, spelled exactly as written, clean and sharp:
+Top third, large bold condensed sans-serif, white, on two lines:
+"THE FOURTH KEY"
+Directly below the title, small clean sans-serif, white, centered:
+"A Psychological Mystery Thriller About Three Keys, a Missing Address, and a Secret That Someone Killed to Protect"
+Bottom of the cover, bold condensed sans-serif, white, wide letter spacing:
+"JEFF D. BRIDGES"
+
+STYLE: Clean modern thriller typography, strong contrast, title readable at thumbnail size, no other text, no logos, no watermark, no borders.
+
+NEGATIVE PROMPT:
+misspelled text, extra text, random letters, watermark, logo, illustration, painting, cartoon, 3d render, digital art, fantasy, monster, blood, gore, neon colors, oversaturated, HDR, lens flare, plastic look, distorted building, warped windows, melted keys, extra keys, floating objects, people, faces, blurry title
+
+Shorter subtitle if the tool misspells the long one:
+"A Psychological Mystery Thriller"
+
+BACK COVER AND SPINE BACKGROUND PROMPT:
+A real 35mm film photograph continuing the same scene: black canal water at night with sleet falling, rusted rail tracks and frosted gravel, a dark brick wall at one side, faint yellow light reflected on the water. No people, no text. Large dark even areas for reading text. Muted steel blue and charcoal with a touch of brass, natural film grain, gritty realistic style. Wide horizontal composition, 300 dpi.
