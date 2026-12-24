@@ -1,0 +1,131 @@
+THE SECOND LIFE OF EMMA REED — KDP UPLOAD PACKAGE
+Jeff D. Bridges
+
+Files
+  THE_SECOND_LIFE_OF_EMMA_REED_Paperback_6x9_bleed.pdf  -> Paperback manuscript
+  THE_SECOND_LIFE_OF_EMMA_REED_Kindle.epub               -> Kindle eBook manuscript
+
+=====================================================================
+BOOK DETAILS
+=====================================================================
+Language:   English
+Title:      The Second Life of Emma Reed
+Subtitle:   A Psychological Identity Thriller About a Woman Presumed Dead and the Friend Who Knows What Really Happened
+Author:     Jeff D. Bridges
+Series, Edition, Contributors: leave blank
+Publishing rights: I own the copyright and I hold the necessary publishing rights
+Sexually explicit images or title: No
+Reading age: leave blank
+
+=====================================================================
+DESCRIPTION (bold the first two lines and the book title in KDP)
+=====================================================================
+Fifteen years ago, Emma Reed went into the dark water beneath an old mill bridge and never came out. Jessica Hart told the police what her brother needed her to say.
+
+Now someone has slipped a card into Jessica's storm shutter, written in words only Emma could know.
+
+Jessica restores old buildings for a living. She knows how rot works: patiently, out of sight, until the whole structure gives way. For fifteen years she has lived alone in a salt-house on a tidal spit in Washington's Blackwood Sound, holding up a lie.
+
+The card asks her to meet at eight the next morning at the Pier Diner. In the corner booth sits a woman in a heavy wool coat. She has Emma's face. Emma's voice. Emma's memories of their teenage summers, down to the secret oath they buried in a brass box.
+
+But the old fracture is on the wrong arm.
+
+Jessica's brother, Julian, is four days from closing a forty-million-dollar deal on the Blackwood waterfront. When Jessica confronts him, he lets slip something no innocent man could know. And in his safe, she finds a file with Emma's name on it.
+
+A private clinic in the foothills. A grief counselor's old tapes. A woman who believes, with her whole heart, that she is someone who died fifteen years ago.
+
+Someone did not just bury Emma Reed. They built a new one. And the only person who can prove what really happened on that bridge is the friend who has spent fifteen years helping to hide it.
+
+The Second Life of Emma Reed is a tense psychological thriller about stolen identity, a family secret, and a woman who finally refuses to keep the silence. For readers who love haunting small-town secrets, unreliable memories, and twists that change everything.
+
+=====================================================================
+CATEGORIES (choose 3 for eBook and 3 for paperback)
+=====================================================================
+Mystery, Thriller & Suspense > Thrillers & Suspense > Psychological
+Mystery, Thriller & Suspense > Thrillers & Suspense > Domestic Thrillers
+Mystery, Thriller & Suspense > Mystery > Women Sleuths
+
+=====================================================================
+KEYWORDS (one per box, each under 50 characters)
+=====================================================================
+childhood secrets lies betrayal domestic suspense
+amnesia memory loss mind control conspiracy
+drowning cold case small town pacific northwest
+brother sister family guilt sibling rivalry
+washington coast seaside mystery corruption
+female sleuth amateur investigation crime fiction
+shocking twist ending page turner gaslighting
+
+=====================================================================
+AI-GENERATED CONTENT QUESTION
+=====================================================================
+Answer truthfully for your book, using Amazon's definitions:
+  AI-generated: text or images created by an AI tool, even if edited afterwards (must be disclosed)
+  AI-assisted: you created it and used a tool only to edit, check or format it (no disclosure needed)
+
+=====================================================================
+KINDLE EBOOK
+=====================================================================
+Manuscript:  THE_SECOND_LIFE_OF_EMMA_REED_Kindle.epub
+Cover:       JPG, 1600 x 2560 pixels
+Price:       $4.99 (70% royalty, about $3.40 per sale)
+KDP Select:  recommended (Kindle Unlimited readers)
+
+=====================================================================
+PAPERBACK
+=====================================================================
+ISBN:          free KDP ISBN
+Ink and paper: Black & white, white paper
+Trim size:     6 x 9 in
+Bleed:         Bleed (PDF only)
+Cover finish:  Matte
+Manuscript:    THE_SECOND_LIFE_OF_EMMA_REED_Paperback_6x9_bleed.pdf
+Cover size (180 pages, bleed):
+  White paper: spine 0.405 in, full cover 12.655 x 9.25 in
+  Cream paper: spine 0.450 in, full cover 12.700 x 9.25 in
+  Leave 2 x 1.2 in empty at the bottom right of the back cover for the barcode.
+Price:         $13.99 (printing about $3.16; you earn about $5.23 per sale)
+
+=====================================================================
+BACK COVER TEXT
+=====================================================================
+Fifteen years ago, Emma Reed went into the dark water beneath an old mill bridge and never came out. Jessica Hart told the police what her brother needed her to say.
+
+Now a woman with Emma's face is waiting in a corner booth at the Pier Diner. She knows Emma's memories, Emma's voice, and the secret oath two teenage girls buried in a brass box. But the old fracture is on the wrong arm.
+
+Someone did not just bury Emma Reed. They built a new one.
+
+A tense psychological thriller about stolen identity, a family secret, and a woman who finally refuses to keep the silence.
+
+=====================================================================
+AD AND SOCIAL LINES
+=====================================================================
+Her best friend drowned fifteen years ago. This morning she ordered coffee across the table.
+She has Emma's face, Emma's voice, Emma's memories. The broken bone is on the wrong arm.
+Someone didn't just bury Emma Reed. They built a new one.
+
+=====================================================================
+COVER PROMPT (front cover, with text)
+=====================================================================
+A professional bestselling psychological thriller book cover, 6x9 inch vertical format, 300 dpi.
+
+IMAGE: A real 35mm film photograph, not digital art. An old weathered timber footbridge with an iron rail crossing above a dark mill sluice on a misty Pacific Northwest tidal inlet at dawn. A lone woman in a heavy dark wool coat stands in the middle of the bridge with her back to the camera, cedar-brown hair loose, looking down at the black water. Below her, her reflection on the still water is soft and faint. Thick sea fog, dark Douglas firs on the far bank, one small weathered cedar house on a gravel spit in the distance. Muted palette of fog gray, deep slate blue and wet timber brown. Quiet, lonely, haunting. Realistic, natural textures, documentary photography style, natural film grain.
+
+TEXT, spelled exactly as written, clean and sharp:
+Top third, large bold condensed sans-serif, white, on two or three lines:
+"THE SECOND LIFE OF EMMA REED"
+Directly below the title, small clean sans-serif, white, centered:
+"A Psychological Identity Thriller About a Woman Presumed Dead and the Friend Who Knows What Really Happened"
+Bottom of the cover, bold condensed sans-serif, white, wide letter spacing:
+"JEFF D. BRIDGES"
+
+STYLE: Clean modern thriller typography, strong contrast, title readable at thumbnail size, no other text, no logos, no watermark, no borders.
+
+NEGATIVE PROMPT:
+misspelled text, extra text, random letters, watermark, logo, illustration, painting, cartoon, 3d render, digital art, fantasy, ghost, monster, blood, gore, neon colors, oversaturated, HDR, lens flare, plastic skin, visible face, distorted body, extra limbs, deformed hands, warped bridge, floating objects, duplicate figures, blurry title
+
+Shorter subtitle if the tool misspells the long one:
+"A Psychological Identity Thriller"
+
+BACK COVER AND SPINE BACKGROUND PROMPT:
+A real 35mm film photograph continuing the same scene: dark still tidal water under thick sea fog, weathered timber pilings rising from the water, dark firs fading into the mist. No people, no text. Large dark even areas for reading text. Muted fog gray and slate blue, natural film grain, realistic documentary style. Wide horizontal composition, 300 dpi.
